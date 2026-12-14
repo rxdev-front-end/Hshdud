@@ -3729,9 +3729,9 @@ end
 env.StarlingUnload = unload
 
 -- Inicio: carrega a configuracao salva (se existir) e valida a licença antes de abrir o menu.
--- Configure uma vez por executor: getgenv().StarlingApiBase = "https://SEU-DOMINIO/api"
+-- Configure uma vez por executor: getgenv().StarlingApiBase = "https://8328-iefdf3zt3sqcf2yamebos-2cdccc0e.us5.manus.computer/api"
 -- ou substitua STARLING_API_BASE pela URL pública do seu Starling publicado.
-local STARLING_API_BASE = env.StarlingApiBase or "https://SEU-DOMINIO/api"
+local STARLING_API_BASE = env.StarlingApiBase or "https://8328-iefdf3zt3sqcf2yamebos-2cdccc0e.us5.manus.computer/api"
 local STARLING_KEY_INPUT = env.StarlingKeyInput or ""
 local LICENSE_GATE_COLOR = Color3.fromRGB(91, 140, 255)
 
